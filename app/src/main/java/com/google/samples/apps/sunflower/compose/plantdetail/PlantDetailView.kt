@@ -235,7 +235,7 @@ private fun PlantDetailsContent(
                     .alpha(contentAlpha())
             )
 
-            if (!isPlanted) {
+            if (!isPlanted && toolbarState == ToolbarState.HIDDEN) {
                 val fabEndMargin = Dimens.PaddingSmall
                 PlantFab(
                     onFabClick = onFabClick,
